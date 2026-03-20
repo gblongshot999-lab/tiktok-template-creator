@@ -1,5 +1,8 @@
 """My Templates — View, reload, duplicate, and manage saved templates."""
 
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+
 import streamlit as st
 from template_db import get_templates, delete_template, save_template, get_template_by_id
 from pdf_generator import generate_pdf
